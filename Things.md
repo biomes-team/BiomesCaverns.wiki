@@ -1,504 +1,2527 @@
 
+## Aaroxis dendoria egg (fert.)
+
+A fertilized aaroxis dendoria egg. If all goes well, it should hatch into an aaroxis dendoria larvae. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $61
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
 ## Abyssal grapes
 
 ![Abyssal grapes](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Item/Crops/AbyssalGrapes/AbyssalGrapes.png "Abyssal grapes")
 
-Although not actually forming grapes, the abyssal grapes are an attempt at creating the perfect nutrient for travelers and mining expeditions. Almost as big as a melon, the fruit is known for having longer lifespans and almost never rotting away when harvested.
+Raw abyssal grapes. Nice to eat, even when raw.
 
 ### Basics
 
-**Hit points:** 85 / 85
+**Hit points:** 60 / 60
 
-**Nutrition:** 0.03
+**Market value:** $1.20
 
-**Age:** 0 seconds
-
-**Growing time:** 14 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 70%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 5
-
-**Harvest yield:** 20
-
-**Lifespan:** 112 days
+**Nutrition:** 0.05
 
 **Flammability:** 100%
 
-**Outdoor beauty:** 1
+**Mass:** 0.03 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
 
 
-## Ambrosyx fungus
+## Acid slug egg (fert.)
 
-A rare wild fungus which yields ambrosyx shrooms. Similar to ambrosia, this shroom is delicious and produces a drug-like mood boost. This fungus cannot be farmed, which makes it very valuable.
-
-### Basics
-
-**Hit points:** 100 / 100
-
-**Nutrition:** 0.29
-
-**Age:** 0 seconds
-
-**Growing time:** 6 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 15%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 4
-
-**Lifespan:** 48 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
-
-
-## Arpeau
-
-Fast-growing, but doesn't yield much usable material. Aquatic fungus.
+A fertilized acid slug egg. If all goes well, it should hatch into a baby acid slug. It can be eaten raw, but it's much better cooked.
 
 ### Basics
 
-**Hit points:** 200 / 200
+**Hit points:** 20 / 20
 
-**Nutrition:** 1.15
+**Market value:** $20
 
-**Age:** 0 seconds
+**Nutrition:** 0.25
 
-**Growing time:** 5 days
+**Flammability:** 70%
 
-**Growth rate:** 100%
+**Mass:** 0.15 kg
 
-**Attributes:** Harvestable, limited lifespan
+**Food poison chance:** 2%
 
-**Fertility requirement:** 70%
+**Beauty:** -4
 
-**Fertility sensitivity:** 50%
+**Deterioration rate:** 0.00 / day
 
-**Light requirement:** 0%
 
-**Max growth temperature:** 58.0C
+## Acid slug meat
 
-**Min growth temperature:** 0.0C
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
 
-**Minimum growing skill to sow:** 6
+### Basics
 
-**Harvest yield:** 20
+**Hit points:** 60 / 60
 
-**Lifespan:** 45 days
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Acid slug
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Acidic slime
+
+
+
+### Basics
 
 **Flammability:** 0%
 
-**Cover effectiveness:** 25%
+**Beauty:** -25
 
-**Mass:** 150.00 kg
-
-**Beauty:** 2
-
-**Outdoor beauty:** 1
+**Cleanliness:** -15.0
 
 
-## Arpeau
+## Ambrosyx shroom
 
-Fast-growing, but doesn't yield much usable material. Aquatic fungus.
-
-### Basics
-
-**Hit points:** 200 / 200
-
-**Nutrition:** 1.15
-
-**Age:** 0 seconds
-
-**Growing time:** 5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 6
-
-**Harvest yield:** 20
-
-**Lifespan:** 45 days
-
-**Flammability:** 0%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Beauty:** 2
-
-**Outdoor beauty:** 1
-
-
-## Baleful bolete
-
-A big blue capped mushroom that grows to roughly the size of a bush. It's often used as growable decor.
-
-### Basics
-
-**Hit points:** 100 / 100
-
-**Nutrition:** 0.19
-
-**Age:** 0 seconds
-
-**Growing time:** 5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 2
-
-**Lifespan:** 40 days
-
-**Flammability:** 35%
-
-**Beauty:** 12
-
-**Outdoor beauty:** 1
-
-
-## Bioluminescence algae
-
-A bioluminescence algae that grows in underground water.
+A soft, rare shroom. Ambrosyx tastes wonderful and produces a subtle mood-increasing chemical high. However, if eaten too often, it can generate a mild addiction.
 
 ### Basics
 
 **Hit points:** 50 / 50
 
-**Nutrition:** 0.29
+**Market value:** $15
 
-**Age:** 0 seconds
+**Nutrition:** 0.20
 
-**Growing time:** 3.5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 15%
-
-**Fertility sensitivity:** 30%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 28 days
+**Max satisfied title:** Count / Countess
 
 **Flammability:** 100%
 
-**Beauty:** 2
+**Mass:** 0.10 kg
 
-**Outdoor beauty:** 2
+**Beauty:** -4
 
+**Deterioration rate:** 4.00 / day
 
-## Bioluminescence algae
+### Drug
 
-A bioluminescence algae that grows in underground water.
+**Recreation:** 50% (chemical consumption)
 
-### Basics
+**Chemical:** Ambrosia
 
-**Hit points:** 50 / 50
+**Drug category:** Social
 
-**Nutrition:** 0.29
+**High gain per dose:** 50%
 
-**Age:** 0 seconds
+**High fall rate:** 75% / day
 
-**Growing time:** 3.5 days
+**High duration per dose:** 0.7 days
 
-**Growth rate:** 100%
+**Tolerance gain per dose:** 3.2%
 
-**Attributes:** Limited lifespan
+**Tolerance fall rate:** 2% / day
 
-**Fertility requirement:** 15%
+**Safe dose interval for adults:** 1.6 days
 
-**Fertility sensitivity:** 30%
+**Random overdose chance:** 0%
 
-**Light requirement:** 0%
+### Drug addiction
 
-**Max growth temperature:** 58.0C
+**New addiction min tolerance:** 15%
 
-**Min growth temperature:** 0.0C
+**New addiction chance:** 1%
 
-**Lifespan:** 28 days
+**Addiction initial severity:** 50%
 
-**Flammability:** 100%
+**Addiction severity per dose:** 10%
 
-**Beauty:** 2
+**Addiction need fill per dose:** 90%
 
-**Outdoor beauty:** 2
+**Addiction need fall rate:** 50% / day
 
+**Addiction need dose interval:** 1.8 days
 
-## Bioluminescence algae
+**Addiction recovery time:** 5.0 days
 
-A bioluminescence algae that grows in underground water.
-
-### Basics
-
-**Hit points:** 50 / 50
-
-**Nutrition:** 0.29
-
-**Age:** 0 seconds
-
-**Growing time:** 3.5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 15%
-
-**Fertility sensitivity:** 30%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 28 days
-
-**Flammability:** 100%
-
-**Beauty:** 2
-
-**Outdoor beauty:** 2
+**Addiction cost:** $8.25 / day
 
 
-## Bioluminescence algae
+## Amphibian meat
 
-A bioluminescence algae that grows in underground water.
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
 
 ### Basics
 
-**Hit points:** 50 / 50
+**Hit points:** 60 / 60
 
-**Nutrition:** 0.29
+**Market value:** $2.00
 
-**Age:** 0 seconds
+**Nutrition:** 0.05
 
-**Growing time:** 3.5 days
+**Flammability:** 50%
 
-**Growth rate:** 100%
+**Mass:** 0.03 kg
 
-**Attributes:** Limited lifespan
+**Source species:** Dark axolotl, fire salamander, goeto toad, maxolotl
 
-**Fertility requirement:** 15%
+**Food poison chance:** 2%
 
-**Fertility sensitivity:** 30%
+**Beauty:** -4
 
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 28 days
-
-**Flammability:** 100%
-
-**Beauty:** 2
-
-**Outdoor beauty:** 2
+**Deterioration rate:** 6.00 / day
 
 
-## Bioluminescence algae
+## Basilisk egg (fert.)
 
-A bioluminescence algae that grows in underground water.
+A fertilized basilisk egg. If all goes well, it should hatch into a baby facet moth. It can be eaten raw, but it's much better cooked.
 
 ### Basics
 
-**Hit points:** 50 / 50
+**Hit points:** 20 / 20
 
-**Nutrition:** 0.29
+**Market value:** $40
 
-**Age:** 0 seconds
+**Nutrition:** 0.25
 
-**Growing time:** 3.5 days
+**Flammability:** 70%
 
-**Growth rate:** 100%
+**Mass:** 0.15 kg
 
-**Attributes:** Limited lifespan
+**Food poison chance:** 2%
 
-**Fertility requirement:** 15%
+**Beauty:** -4
 
-**Fertility sensitivity:** 30%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 28 days
-
-**Flammability:** 0%
-
-**Beauty:** 2
-
-**Outdoor beauty:** 2
+**Deterioration rate:** 2.00 / day
 
 
-## Bioluminescence algae
+## Basilisk meat
 
-A bioluminescence algae that grows in underground water.
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
 
 ### Basics
 
-**Hit points:** 50 / 50
+**Hit points:** 60 / 60
 
-**Nutrition:** 0.29
+**Market value:** $2.00
 
-**Age:** 0 seconds
+**Nutrition:** 0.05
 
-**Growing time:** 3.5 days
+**Flammability:** 50%
 
-**Growth rate:** 100%
+**Mass:** 0.03 kg
 
-**Attributes:** Limited lifespan
+**Source species:** Basilisk
 
-**Fertility requirement:** 15%
+**Food poison chance:** 2%
 
-**Fertility sensitivity:** 30%
+**Beauty:** -4
 
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 28 days
-
-**Flammability:** 100%
-
-**Beauty:** 2
-
-**Outdoor beauty:** 2
+**Deterioration rate:** 6.00 / day
 
 
-## Black lily
+## Bloodrop moth egg (fert.)
 
-A large flower that has adapted to near-lightless conditions. It can often be found in the light of glowing fungi.
+A fertilized bloodrop moth egg. If all goes well, it should hatch into a bloodrop larva. It can be eaten raw, but it's much better cooked.
 
 ### Basics
 
-**Hit points:** 85 / 85
+**Hit points:** 20 / 20
 
-**Nutrition:** 0.72
+**Market value:** $40
 
-**Age:** 0 seconds
+**Nutrition:** 0.25
 
-**Growing time:** 2 days
+**Flammability:** 70%
 
-**Growth rate:** 0%
+**Mass:** 0.15 kg
 
-**Attributes:** Limited lifespan
+**Food poison chance:** 2%
 
-**Fertility requirement:** 5%
+**Beauty:** -4
 
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 5%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 16 days
-
-**Flammability:** 35%
-
-**Beauty:** 14
-
-**Outdoor beauty:** 14
-
-
-## Bleeding tooth
-
-A huge mushroom that secretes a red, blood-like fluid.
-
-### Basics
-
-**Hit points:** 100 / 100
-
-**Age:** 0 seconds
-
-**Growing time:** 2 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 100%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 16 days
-
-**Flammability:** 100%
-
-**Outdoor beauty:** 1
+**Deterioration rate:** 2.00 / day
 
 
 ## Blue crystal
+
+Blue crystal mined from crystal caves.
+
+### Basics
+
+**Market value:** $1.00
+
+**Flammability:** 0%
+
+**Mass:** 1.00 kg
+
+**Beauty:** 4
+
+**Construction speed:** 70%
+
+### Multipliers when made of this
+
+**Max hit points:** 180%
+
+**Blunt damage:** 60%
+
+**Sharp damage:** 100%
+
+**Melee cooldown:** 120%
+
+**Rest effectiveness:** 90%
+
+**Door opening speed:** 50%
+
+**Work to build:** 650%
+
+**Work to make:** 140%
+
+**Beauty:** 125%
+
+**Flammability:** 0%
+
+**Market value:** 60%
+
+### Offsets when made of this
+
+**Work to build:** +3
+
+**Beauty:** +1
+
+
+## Boomapillar egg (fert.)
+
+A fertilized boomapillar egg. If all goes well, it should hatch into a baby boomapillar.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $30
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 0.00 / day
+
+
+## Bovine beetle egg (fert.)
+
+A bovine beetle egg. If all goes well, it should hatch into a bovine grub. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $40
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Brittle chitin
+
+Chitin of a giant insect. It doesn't protect very well.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $1.00
+
+**Flammability:** 100%
+
+**Mass:** 0.03 kg
+
+**Source species:** Cinnabar caterpillar, boomapillar, boom pupa, boom moth, bovine grub, crystalback grub, fungal weevil, moss grub, royal rhino grub, shatterjaw grub
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+### Multipliers when made of this
+
+**Max hit points:** 100%
+
+**Armor - Sharp:** 80%
+
+**Armor - Blunt:** 40%
+
+**Armor - Heat:** 150%
+
+**Insulation - Cold:** 10.0C
+
+**Insulation - Heat:** 10.0C
+
+**Flammability offset:** -20%
+
+**Beauty:** 100%
+
+
+## Cave cricket egg (fert.)
+
+A fertilized cave cricket egg. If all goes well, it should hatch into a cave cricket. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $20
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Cave cricket egg (unfert.)
+
+An unfertilized cave cricket egg. It can be eaten raw, but it's much, much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $20
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Cave spider egg (fert.)
+
+A cave spider egg. If all goes well, it should hatch into a horrifying baby spider. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $40
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Cave spider meat
+
+Raw butchered flesh. If necessary, can be cooked into meals, or even eaten raw. Extremely unappetizing.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $0.50
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Cave spider
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Chem snail egg (fert.)
+
+A fertilized chem snail egg. If all goes well, it should hatch into a baby chemsnail. It can be used as fuel.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $30
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 0.00 / day
+
+
+## Chem snail egg (unfert.)
+
+An unfertilized chem snail egg. It can be eaten raw, but it's much, much better cooked. It can be used as fuel.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $20
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 0.00 / day
+
+
+## Chem snail meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Chem snail
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Chemfuel trail
+
+A trail of hardened flammable chemslime left from a chem snail.
+
+### Basics
+
+**Hit points:** 50 / 50
+
+**Flammability:** 200%
+
+**Beauty:** -3
+
+**Cleanliness:** -5.0
+
+
+## Crimson silk
+
+A blood red silk produced by a species of subterranean moth. It is luxuriously soft.
+
+### Basics
+
+**Hit points:** 80 / 80
+
+**Market value:** $5.00
+
+**Flammability:** 120%
+
+**Mass:** 0.01 kg
+
+**Beauty:** -4
+
+**Deterioration rate:** 4.00 / day
+
+### Multipliers when made of this
+
+**Max hit points:** 130%
+
+**Armor - Sharp:** 36%
+
+**Armor - Blunt:** 0%
+
+**Armor - Heat:** 0%
+
+**Insulation - Cold:** 10.0C
+
+**Insulation - Heat:** 10.0C
+
+**Beauty:** 600%
+
+**Flammability:** 40%
+
+
+## Crystal carapace
+
+A crystallized carapace that is commonly found on arthropods in crystal-heavy caverns.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $7.50
+
+**Flammability:** 100%
+
+**Mass:** 0.03 kg
+
+**Source species:** Crystal mimic mantis, crystalline caterpillar, facet pupa, facet moth, jewelbug
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+### Multipliers when made of this
+
+**Max hit points:** 140%
+
+**Armor - Sharp:** 140%
+
+**Armor - Blunt:** 70%
+
+**Armor - Heat:** 150%
+
+**Insulation - Cold:** 18.0C
+
+**Insulation - Heat:** 8.0C
+
+**Flammability offset:** -20%
+
+**Beauty:** 400%
+
+
+## Crystal crab meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Crystal crab
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Crystal crab meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Crystal crab
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Crystal crab meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Crystal crab
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Crystal crab meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Crystal crab
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Crystal crab meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Crystal crab
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Crystal crab meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Crystal crab
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Crystal fairy mole meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Crystal fairy mole
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Crystal mimic mantis egg (fert.)
+
+A fertilized crystal mantis egg. If all goes well, it should hatch into a mantis larvae. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $40
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Crystalback beetle egg (fert.)
+
+A fertilized crystalback beetle egg. If all goes well, it should hatch into a crystalback beetle larvae. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $61
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Crystalope meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Crystalope
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Dark axolotl egg (fert.)
+
+A fertilized dark axolotl egg. If all goes well, it should hatch into an axolotl. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $24
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.50 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Deep chitin
+
+A nearly inflammable and heat-proof chitin. It is only found on the creatures from the deepest and hottest environments within the UnderRim.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $8.50
+
+**Flammability:** 5%
+
+**Mass:** 0.03 kg
+
+**Source species:** Foundry grub
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+### Multipliers when made of this
+
+**Max hit points:** 110%
+
+**Armor - Sharp:** 150%
+
+**Armor - Blunt:** 100%
+
+**Armor - Heat:** 600%
+
+**Insulation - Cold:** 20.0C
+
+**Insulation - Heat:** 50.0C
+
+**Flammability offset:** -15%
+
+**Beauty:** 200%
+
+**Flammability:** 0%
+
+
+## Drill pod
+
+![Drill pod](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Building/Drillpod/Drillpod.png "Drill pod")
+
+A launchable subterranean cargo pod capable of carrying people, items, or animals. Can be used for sending gifts, transporting people or supplies, surprise attacks, or reinforcing battles.
+
+### Basics
+
+**Hit points:** 250 / 250
+
+**Flammability:** 50%
+
+**Cover effectiveness:** 50%
+
+**Terrain requirement:** Medium
+
+**Construction skill required:** 6
+
+### Building
+
+**Paintable:** No
+
+**Work to build:** 27
+
+
+## Drop pod
+
+![Drop pod](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Building/Drillpod/Drillpod.png "Drop pod")
+
+
+
+### Basics
+
+**Hit points:** 500 / 500
+
+**Market value:** $0
+
+**Flammability:** 0%
+
+
+## Dulcis
+
+![Dulcis](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Item/Crops/Dulcis/Dulcis.png "Dulcis")
+
+Dulcis mushrooms. Nice to eat, even when raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $1.20
+
+**Nutrition:** 0.05
+
+**Flammability:** 100%
+
+**Mass:** 0.03 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Facet moth egg (fert.)
+
+A fertilized facet moth egg. If all goes well, it should hatch into a facet larvae. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $40
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Fire salamander egg (fert.)
+
+A fertilized fire salamander egg. If all goes well, it should hatch into a fire salamander. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $24
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.50 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Fire salamander egg (unfert.)
+
+An unfertilized fire salamander egg. It can be eaten raw, but it's much, much better cooked.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $24
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.50 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Firefoam
+
+
+
+### Basics
+
+**Flammability:** 0%
+
+**Beauty:** -25
+
+**Cleanliness:** -5.0
+
+
+## Foundry beetle egg (fert.)
+
+A fertilized foundry beetle egg. If all goes well, it should hatch into a baby foundry beetle. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $40
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Fresh shimmershroom
+
+![Fresh shimmershroom](C:/Program Files (x86)/Steam/steamapps/workshop/content/294100/2969748433/1.4CaveworldFloraUnleashed/Textures/Things/Item/Resource/PlantFoodRaw/BMT_RawShimmershroom.png "Fresh shimmershroom")
+
+Raw shimmershroom. Its delicate taste and nutritional qualities are much appreciated by caveworlds inhabitants.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $3.00
+
+**Nutrition:** 0.10
+
+**Recreation:** 1% (food consumption)
+
+**Flammability:** 100%
+
+**Mass:** 0.03 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Fungal ferret meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Fungal ferret
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Fungal medicine
+
+A pack of fungal concoctions extracted from the mortal morel. It is less potent than industrial pharmaceuticals, but much better than nothing.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $10
+
+**Medical tend quality maximum:** 70%
+
+**Medical potency:** 60%
+
+**Flammability:** 130%
+
+**Mass:** 0.35 kg
+
+**Experience gain factor:** 50%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Fungal weevil egg (fert.)
+
+A fertilized fungal weevil egg. If all goes well, it should hatch into a baby weevil. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $20
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 0.00 / day
+
+
+## Fungiponics basin
+
+![Fungiponics basin](C:/Program Files (x86)/Steam/steamapps/workshop/content/294100/2969748433/1.4CaveworldFloraUnleashed/Textures/Things/Building/Linked/BMT_Fungiponics_Atlas.png "Fungiponics basin")
+
+Not a basin at all, but a series of rotting logs fixed in place with holes for mycelium starters. Growing mushrooms doesn't require light or power hungry watering systems.
+
+### Basics
+
+**Hit points:** 25 / 25
+
+**Flammability:** 20%
+
+**Cover effectiveness:** 30%
+
+**Terrain requirement:** Medium
+
+**Cleanliness:** -10.0
+
+### Building
+
+**Paintable:** No
+
+**Work to build:** 6
+
+
+## Giant leaf
+
+![Giant leaf](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Item/Crops/GiantLeaf/GiantLeaf.png "Giant leaf")
+
+A giant and very impressive leaf.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $0.90
+
+**Nutrition:** 0.05
+
+**Flammability:** 100%
+
+**Mass:** 0.01 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Giant slug egg (fert.)
+
+A fertilized giant slug egg. If all goes well, it should hatch into a baby slug. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $20
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 0.00 / day
+
+
+## Giant slug egg (unfert.)
+
+An unfertilized giant slug egg. It can be eaten raw, but it's much, much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $20
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 0.00 / day
+
+
+## Giant slug meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Giant slug
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Giant snail egg (fert.)
+
+A fertilized giant snail egg. If all goes well, it should hatch into a baby snail. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $20
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 0.00 / day
+
+
+## Giant snail meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Giant snail
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Gleamcap salve
+
+![Gleamcap salve](C:/Program Files (x86)/Steam/steamapps/workshop/content/294100/2969748433/1.4CaveworldFloraUnleashed/Textures/Things/Item/Resource/BMT_GleamcapSalve.png "Gleamcap salve")
+
+A massive gleamcap, dripping with salve. Known for its natural healing properties by caveworld tenders, it can be used to treat injuries and ease the pain.
+
+### Basics
+
+**Hit points:** 100 / 100
+
+**Market value:** $10
+
+**Medical potency:** 60%
+
+**Flammability:** 100%
+
+**Mass:** 0.60 kg
+
+**Experience gain factor:** 50%
+
+**Beauty:** -4
+
+**Deterioration rate:** 4.00 / day
+
+
+## Gleamcapsules
+
+![Gleamcapsules](C:/Program Files (x86)/Steam/steamapps/workshop/content/294100/2969748433/1.4CaveworldFloraUnleashed/Textures/Things/Item/Drug/BMT_Gleamcapsules.png "Gleamcapsules")
+
+Potent pain relief with none of the side effects of the raw spores.
+
+### Basics
+
+**Hit points:** 50 / 50
+
+**Market value:** $18
+
+**Max satisfied title:** Count / Countess
+
+**Flammability:** 70%
+
+**Mass:** 0.005 kg
+
+**Created at:** Drug lab
+
+**Work to make:** 10
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+### Drug
+
+**Drug category:** Medical
+
+**High gain per dose:** 100%
+
+**High fall rate:** 75% / day
+
+**High duration per dose:** 1.3 days
+
+**Safe dose interval for adults:** Always safe
+
+**Random overdose chance:** 0%
+
+### Effects
+
+**Pain:** x10%
+
+
+## Glimmerslime
+
+![Glimmerslime](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Item/Crops/Glimmerslime/Glimmerslime.png "Glimmerslime")
+
+glimmerslime is one of the slime molds, which are not real mushrooms at all. they live in symbiosis with the shinecaps.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $1.20
+
+**Nutrition:** 0.05
+
+**Flammability:** 100%
+
+**Mass:** 0.03 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Glitter
+
+A crystalized version of the jade glint juices. When snorted, it makes the user better at physical labor and affects their mood. Like many drugs, it is addictive, though it is only half as addictive as yayo.
+
+While the fungus was originally designed for beauty, the drug made from it is now used to control mining corp workers at the cost of their health.
+
+### Basics
+
+**Hit points:** 50 / 50
+
+**Market value:** $21
+
+**Max satisfied title:** Count / Countess
+
+**Flammability:** 100%
+
+**Mass:** 0.05 kg
+
+**Created at:** Drug lab
+
+**Work to make:** 6
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+### Drug
+
+**Recreation:** 50% (chemical consumption)
+
+**Chemical:** Psychite
+
+**Drug category:** Hard
+
+**High gain per dose:** 75%
+
+**High fall rate:** 175% / day
+
+**High duration per dose:** 0.4 days
+
+**Tolerance gain per dose:** 2%
+
+**Tolerance fall rate:** 1.5% / day
+
+**Safe dose interval for adults:** Never safe
+
+**Random overdose chance:** 1%
+
+**Sleep:** +25%
+
+### Effects
+
+**Global work speed:** +25%
+
+**Sleep fall rate:** +45%
+
+**Moving:** +20%
+
+### Drug addiction
+
+**New addiction min tolerance:** 0%
+
+**New addiction chance:** 5%
+
+**Addiction initial severity:** 50%
+
+**Addiction severity per dose:** 10%
+
+**Addiction need fill per dose:** 90%
+
+**Addiction need fall rate:** 50% / day
+
+**Addiction need dose interval:** 1.8 days
+
+**Addiction recovery time:** 15.0 days
+
+**Addiction cost:** $12 / day
+
+
+## Glowslug egg (fert.)
+
+A fertilized glowslug egg. If all goes well, it should hatch into a baby slug. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $23
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 0.00 / day
+
+
+## Glowslug meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Glowslug
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Glowsnail egg (fert.)
+
+A fertilized glowsnail egg. If all goes well, it should hatch into a baby snail. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $23
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 0.00 / day
+
+
+## Glowsnail meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Glowsnail
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Goeto toad egg (fert.)
+
+A fertilized goeto egg. If all goes well, it should hatch into a goeto toad. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $7.00
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Goeto toad egg (unfert.)
+
+An unfertilized goeto egg. It can be eaten raw, but it's much, much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $7.00
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Huge blue crystal
+
+![Huge blue crystal](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Crystals/BlueHuge/BlueHuge.png "Huge blue crystal")
+
+A blue crystal from the depths of the crystal cave. This crystal is large enough that a smaller crystal could break off from it.
+
+### Basics
+
+**Hit points:** 120 / 120
+
+**Market value:** $340
+
+**Flammability:** 0%
+
+**Cover effectiveness:** 35%
+
+**Mass:** 70.00 kg
+
+**Beauty:** 15
+
+**Outdoor beauty:** 5
+
+**Sell price multiplier:** 70%
+
+### Building
+
+**Paintable:** No
+
+**Work to uninstall:** 4
+
+
+## Jade glints
+
+![Jade glints](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Item/Crops/JadeGlints/JadeGlints.png "Jade glints")
+
+A harvested form of the jade glint fungus. In its base form, it can give a tiny but non-addictive bodily high. It can be refined into a drug known as Glitter.
+
+### Basics
+
+**Hit points:** 50 / 50
+
+**Market value:** $15
+
+**Nutrition:** 0.20
+
+**Flammability:** 100%
+
+**Mass:** 0.10 kg
+
+**Beauty:** -4
+
+**Deterioration rate:** 4.00 / day
+
+### Drug
+
+**Recreation:** 70% (chemical consumption)
+
+**Drug category:** Social
+
+**High gain per dose:** 50%
+
+**High fall rate:** 85% / day
+
+**High duration per dose:** 0.6 days
+
+**Safe dose interval for adults:** Always safe
+
+**Random overdose chance:** 0%
+
+### Effects
+
+**Global work speed:** +2.5%
+
+**Moving:** +3%
+
+
+## Jewelbug egg (fert.)
+
+A jewel egg. If all goes well, it should hatch into a baby jewelbug. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $10
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Kessinger
+
+![Kessinger](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Item/Crops/Kessinger/Kessinger.png "Kessinger")
+
+Nutrient-rich fungal body, harvested and compacted for storage. Kessinger is good animal feed, but inedible for humans.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $1.20
+
+**Nutrition:** 0.05
+
+**Flammability:** 100%
+
+**Mass:** 0.02 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Large blue crystal
+
+A blue crystal from the depths of the crystal cave.
+
+### Basics
+
+**Hit points:** 90 / 90
+
+**Flammability:** 0%
+
+**Cover effectiveness:** 35%
+
+**Beauty:** 12
+
+**Outdoor beauty:** 5
+
+### Building
+
+**Paintable:** No
+
+
+## Lava generator
+
+Produces electricity from the intense heat of lava and magma. It pipes must be placed within the molten rock to function. If lava generators are placed too close together, the turbulence they generate will interfere and reduce power generation.
+
+### Basics
+
+**Hit points:** 1000 / 1000
+
+**Flammability:** 0%
+
+**Cover effectiveness:** 75%
+
+**Terrain requirement:** Heavy, Lava
+
+**Construction skill required:** 10
+
+**Beauty:** -20
+
+### Building
+
+**Paintable:** No
+
+**Work to build:** 67
+
+
+## Magma lizard egg (fert.)
+
+A fertilized magma lizard egg. If all goes well, it should hatch into a baby facet moth. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $40
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Magma lizard meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Magma lizard
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Maxolotl egg (fert.)
+
+A fertilized maxolotl egg. If all goes well, it should hatch into a maxolotl. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $24
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.50 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Medium blue crystal
+
+A blue crystal from the depths of the crystal cave.
+
+### Basics
+
+**Hit points:** 50 / 50
+
+**Flammability:** 0%
+
+**Cover effectiveness:** 35%
+
+**Beauty:** 9
+
+**Outdoor beauty:** 5
+
+### Building
+
+**Paintable:** No
+
+
+## Megabat meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Megabat
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Megapleura egg (fert.)
+
+A fertilized megapleura egg. If all goes well, it should hatch into a baby facet moth. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $40
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Metallo snail egg (fert.)
+
+A fertilized giant snail egg. If all goes well, it should hatch into a baby snail. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $20
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 0.00 / day
+
+
+## Metallosnail meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Metallosnail
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Mole meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Mole
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Moonless silk
+
+Tanned, dried, scraped mushroom layers. A good underground material for making clothes and bags.
+
+### Basics
+
+**Hit points:** 80 / 80
+
+**Market value:** $1.50
+
+**Flammability:** 120%
+
+**Mass:** 0.03 kg
+
+**Source species:** 
+
+**Beauty:** -4
+
+**Deterioration rate:** 4.00 / day
+
+### Multipliers when made of this
+
+**Max hit points:** 130%
+
+**Armor - Sharp:** 36%
+
+**Armor - Blunt:** 15%
+
+**Armor - Heat:** 95%
+
+**Insulation - Cold:** 25.0C
+
+**Insulation - Heat:** 90.0C
+
+**Flammability offset:** -40%
+
+**Beauty:** 320%
+
+**Flammability:** 5%
+
+
+## Moss beetle egg (fert.)
+
+A moss beetle egg. If all goes well, it should hatch into a moss grub. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $10
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Mushroom fermenting barrel
+
+A barrel for fermenting mushroom must into mushroom wine.
+
+### Basics
+
+**Hit points:** 100 / 100
+
+**Market value:** $57
+
+**Flammability:** 100%
+
+**Cover effectiveness:** 45%
+
+**Mass:** 10.00 kg
+
+**Terrain requirement:** Light
+
+**Cleanliness:** -5.0
+
+**Sell price multiplier:** 70%
+
+### Building
+
+**Paintable:** No
+
+**Work to build:** 10
+
+**Work to uninstall:** 4
+
+
+## Mushroom leather
+
+A squishy damp fabric, not really leather.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.10
+
+**Flammability:** 20%
+
+**Mass:** 0.03 kg
+
+**Created at:** Crafting spot, electric tailor bench, hand tailor bench
+
+**Source species:** 
+
+**Beauty:** -4
+
+**Deterioration rate:** 4.00 / day
+
+### Multipliers when made of this
+
+**Max hit points:** 130%
+
+**Armor - Sharp:** 45%
+
+**Armor - Blunt:** 24%
+
+**Armor - Heat:** 180%
+
+**Insulation - Cold:** 9.0C
+
+**Insulation - Heat:** 22.0C
+
+
+## Mushroom must
+
+![Mushroom must](C:/Program Files (x86)/Steam/steamapps/workshop/content/294100/2969748433/1.4CaveworldFloraUnleashed/Textures/Things/Item/Resource/BMT_MushroomMust.png "Mushroom must")
+
+Un-fermented mushroom wine. This substance needs to ferment in a mushroom fermenting barrel before it becomes drinkable.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.50
+
+**Flammability:** 20%
+
+**Mass:** 0.80 kg
+
+**Created at:** Brewery
+
+**Beauty:** -4
+
+**Deterioration rate:** 1.00 / day
+
+
+## Mycelial blocks
+
+Blocks of compacted mycelium, the fibrous root-like part of fungi. Decent animal feed that won't decay, but inedible for humans.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $0.60
+
+**Nutrition:** 0.05
+
+**Flammability:** 150%
+
+**Mass:** 0.01 kg
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Owlbear egg (fert.)
+
+A fertilized owlbear egg. If all goes well, it should hatch into a baby owlbear. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $40
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Owlbear meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Owlbear
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Pillbug egg (fert.)
+
+A pillbug egg. If all goes well, it should hatch into a baby pillbug. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $10
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Raw glowbulb
+
+![Raw glowbulb](C:/Program Files (x86)/Steam/steamapps/workshop/content/294100/2969748433/1.4CaveworldFloraUnleashed/Textures/Things/Item/Resource/PlantFoodRaw/BMT_RawGlowbulb.png "Raw glowbulb")
+
+Raw glowbulb. While its tough rubbery flesh makes it heavy and unappealing to eat raw, it also makes it slow to rot.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 100%
+
+**Mass:** 0.04 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Raw greyfields
+
+![Raw greyfields](C:/Program Files (x86)/Steam/steamapps/workshop/content/294100/2969748433/1.4CaveworldFloraUnleashed/Textures/Things/Item/Resource/PlantFoodRaw/BMT_RawGreyfields.png "Raw greyfields")
+
+Raw greyfield mushrooms, ready to be cooked into food or processed into mushroom wine.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 100%
+
+**Mass:** 0.03 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Royal chitin
+
+A legendary, royal, chitinous shell. It is only found on the strongest and or rarest creatures from within the bowels of the earth.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $10
+
+**Flammability:** 100%
+
+**Mass:** 0.03 kg
+
+**Source species:** Cave spider, crystal crab, crystal crab, crystal crab, crystal crab, crystal crab, crystal crab, royal rhino beetle
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+### Multipliers when made of this
+
+**Max hit points:** 180%
+
+**Armor - Sharp:** 180%
+
+**Armor - Blunt:** 80%
+
+**Armor - Heat:** 150%
+
+**Insulation - Cold:** 20.0C
+
+**Insulation - Heat:** 20.0C
+
+**Flammability offset:** -50%
+
+**Beauty:** 600%
+
+
+## Royal rhino beetle egg (fert.)
+
+A royal rhino beetle egg. If all goes well, it should hatch into a royal rhino grub. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $70
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.50 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Royal rhino beetle horn
+
+![Royal rhino beetle horn](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Item/RoyalRhinoHorn/RoyalRhinoHorn.png "Royal rhino beetle horn")
+
+A royal rhino beetle's horn. It's priceless in most markets. This is a true trophy and needed for special items.
+
+### Basics
+
+**Hit points:** 150 / 150
+
+**Market value:** $200
+
+**Flammability:** 40%
+
+**Mass:** 3.00 kg
+
+**Beauty:** -4
+
+**Deterioration rate:** 0.50 / day
+
+
+## Shatterjaw beetle egg (fert.)
+
+A shatterjaw beetle egg. If all goes well, it should hatch into a shatter grub. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $70
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.50 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Slime
+
+
+
+### Basics
+
+**Flammability:** 0%
+
+**Beauty:** -25
+
+**Cleanliness:** -5.0
+
+
+## Small blue crystal
 
 A blue crystal from the depths of the crystal cave.
 
@@ -506,2147 +2529,404 @@ A blue crystal from the depths of the crystal cave.
 
 **Hit points:** 20 / 20
 
-**Nutrition:** 0.00
-
-**Growing time:** 33.3 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable
-
-**Fertility requirement:** 0%
-
-**Fertility sensitivity:** 0%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 7
-
-**Harvest yield:** 6
-
 **Flammability:** 0%
 
-**Cover effectiveness:** 25%
-
-**Beauty:** 5
-
-**Outdoor beauty:** 5
-
-
-## Boomspore shroom
-
-A fungus grown by cavern dwelling populace for its dangerously volatile pods which can be refined into chemfuel.
-
-### Basics
-
-**Hit points:** 120 / 120
-
-**Nutrition:** 0.30
-
-**Age:** 0 seconds
-
-**Growing time:** 5 days
-
-**Growth rate:** 39%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 368.2C
-
-**Min growth temperature:** 31.8C
-
-**Harvest yield:** 4
-
-**Lifespan:** 40 days
-
-**Flammability:** 0%
-
-**Outdoor beauty:** 1
-
-
-## Brightbell
-
-A small pretty mushroom that glows in the dark.
-
-### Basics
-
-**Hit points:** 85 / 85
-
-**Nutrition:** 0.19
-
-**Age:** 0 seconds
-
-**Growing time:** 5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 2
-
-**Lifespan:** 40 days
-
-**Flammability:** 35%
-
-**Beauty:** 12
-
-**Outdoor beauty:** 14
-
-
-## Brightbells
-
-A very elegant fungus, appreciated by miners for the light emitted by the little bulbs ending its fragile branches. It is often used by caveworld people as a natural lightning; its fibrous texture renders it inedible though.
-
-### Basics
-
-**Hit points:** 15 / 15
-
-**Nutrition:** 0.02
-
-**Age:** 0 seconds
-
-**Growing time:** 4 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 50%
-
-**Fertility sensitivity:** 100%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 32 days
-
-**Flammability:** 30%
-
-**Cover effectiveness:** 20%
-
-**Beauty:** 20
-
-**Outdoor beauty:** 1
-
-
-## Burned shroom
-
-A burned mushroom stump. It's ugly and yields very little usable logs.
-
-### Basics
-
-**Hit points:** 77 / 100
-
-**Growing time:** 30 days
-
-**Attributes:** Harvestable
-
-**Fertility requirement:** 1%
-
-**Fertility sensitivity:** 0%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 4
-
-**Flammability:** 0%
-
-**Cover effectiveness:** 20%
-
-**Beauty:** -8
-
-**Deterioration rate:** 0.00 / day
-
-
-## Candlesnuff
-
-An ash pale mushroom tree. It is slow-growing but can survive the intense heat of the nearby magma.
-
-### Basics
-
-**Hit points:** 200 / 200
-
-**Nutrition:** 0.30
-
-**Age:** 0 seconds
-
-**Growing time:** 12 days
-
-**Growth rate:** 39%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 70%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 368.2C
-
-**Min growth temperature:** 31.8C
-
-**Minimum growing skill to sow:** 6
-
-**Harvest yield:** 12
-
-**Lifespan:** 108 days
-
-**Flammability:** 0%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Beauty:** 1
-
-**Outdoor beauty:** 1
-
-
-## Chromacap
-
-![Chromacap](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Plant/Chromacap/Chromacap.png "Chromacap")
-
-A genetically engineered mushroom-like crop reminescent of Tinctoria. It secretes a self-altering dye which can be coaxed into different colors and used to change the color of walls, buildings, and more.
-
-### Basics
-
-**Hit points:** 100 / 100
-
-**Age:** 0 seconds
-
-**Growing time:** 2 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 1
-
-**Lifespan:** 6 days
-
-**Flammability:** 100%
-
-**Beauty:** 1
-
-**Outdoor beauty:** 1
-
-
-## Coral club
-
-A fungus that grows in a shape much like some corals.
-
-### Basics
-
-**Hit points:** 100 / 100
-
-**Nutrition:** 0.72
-
-**Age:** 0 seconds
-
-**Growing time:** 5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 2
-
-**Lifespan:** 40 days
-
-**Flammability:** 35%
-
-**Beauty:** 3
-
-**Outdoor beauty:** 3
-
-
-## Crimson cap
-
-A big crimson-capped mushroom. It is sometimes mistakenly identified as Dulcis by inexperienced mushroom pickers.
-
-### Basics
-
-**Hit points:** 100 / 100
-
-**Nutrition:** 0.19
-
-**Age:** 0 seconds
-
-**Growing time:** 5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 2
-
-**Lifespan:** 40 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
-
-
-## Crystalcap
-
-A strong crystal caped mushroom tree. Slow-growing, but this woody fungus is very strong and attractive.
-
-### Basics
-
-**Hit points:** 200 / 200
-
-**Nutrition:** 0.30
-
-**Age:** 0 seconds
-
-**Growing time:** 30 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 6
-
-**Harvest yield:** 40
-
-**Lifespan:** 270 days
-
-**Flammability:** 25%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
+**Cover effectiveness:** 35%
 
 **Beauty:** 6
 
-**Outdoor beauty:** 1
+**Outdoor beauty:** 5
 
+### Building
 
-## Crystaltip brambles
+**Paintable:** No
 
-Tangled, thorny, crystaline shoots covered with leaves. Crystaltip brambles grow in clusters, and slow down anyone moving over them.
 
-### Basics
+## Sonar rabbit meat
 
-**Hit points:** 100 / 100
-
-**Nutrition:** 0.29
-
-**Age:** 0 seconds
-
-**Growing time:** 3 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 70%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 24 days
-
-**Flammability:** 100%
-
-**Outdoor beauty:** 1
-
-
-## Dewshrooms
-
-Sewdew light up to attract small prey, which becomes trapped in it's sticky gills.
-
-### Basics
-
-**Hit points:** 50 / 50
-
-**Nutrition:** 0.12
-
-**Age:** 0 seconds
-
-**Growing time:** 3.5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 0%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 28 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
-
-
-## Dulcis
-
-An oddly sweet mushroom grown by cave dwellers in place of berries. It can survive in a wide range of temperatures.
-
-### Basics
-
-**Hit points:** 120 / 120
-
-**Nutrition:** 0.03
-
-**Age:** 0 seconds
-
-**Growing time:** 7 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 368.2C
-
-**Min growth temperature:** -6.0C
-
-**Minimum growing skill to sow:** 4
-
-**Harvest yield:** 16
-
-**Lifespan:** 56 days
-
-**Flammability:** 10%
-
-**Outdoor beauty:** 1
-
-
-## Embrun
-
-A strong brown mushroom tree. Slow-growing, but this woody fungus is very strong and attractive.
-
-### Basics
-
-**Hit points:** 200 / 200
-
-**Nutrition:** 0.30
-
-**Age:** 0 seconds
-
-**Growing time:** 12 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 6
-
-**Harvest yield:** 25
-
-**Lifespan:** 108 days
-
-**Flammability:** 25%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Beauty:** 2
-
-**Outdoor beauty:** 1
-
-
-## Exploding angel
-
-A mushroom filled with volatile natural chemicals. This volatility makes it explode when impacted.
-
-### Basics
-
-**Hit points:** 200 / 200
-
-**Nutrition:** 0.30
-
-**Age:** 0 seconds
-
-**Growing time:** 5 days
-
-**Growth rate:** 39%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 75%
-
-**Fertility sensitivity:** 75%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 368.2C
-
-**Min growth temperature:** 31.8C
-
-**Minimum growing skill to sow:** 6
-
-**Harvest yield:** 7
-
-**Lifespan:** 45 days
-
-**Flammability:** 0%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Outdoor beauty:** 1
-
-
-## Fire lavender
-
-This type of lavender originated in volcanic areas on the surface but adapted to surviving off the glow of magma deep underground. It is well loved by cavern-dwelling botanists for its beauty.
-
-### Basics
-
-**Hit points:** 100 / 100
-
-**Nutrition:** 0.15
-
-**Age:** 0 seconds
-
-**Growing time:** 5 days
-
-**Growth rate:** 0%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 50%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 2
-
-**Lifespan:** 40 days
-
-**Flammability:** 0%
-
-**Outdoor beauty:** 1
-
-
-## FloorMold
-
-A wiggly looking mold that grows underground.
-
-### Basics
-
-**Hit points:** 50 / 50
-
-**Nutrition:** 0.12
-
-**Age:** 0 seconds
-
-**Growing time:** 3.5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 0%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 28 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
-
-
-## Fungusfern
-
-A symbiosis between two species of mushroom and fern that lives in crystal caverns.
-
-### Basics
-
-**Hit points:** 120 / 120
-
-**Nutrition:** 0.29
-
-**Age:** 0 seconds
-
-**Growing time:** 3 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 24 days
-
-**Flammability:** 100%
-
-**Cover effectiveness:** 20%
-
-**Outdoor beauty:** 1
-
-
-## Giant leaf
-
-![Giant leaf](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Item/Crops/GiantLeaf/GiantLeaf.png "Giant leaf")
-
-A giant and very impressive leaf. Gathering water and mineral elements from the ground.
-
-### Basics
-
-**Hit points:** 85 / 85
-
-**Nutrition:** 0.03
-
-**Age:** 0 seconds
-
-**Growing time:** 12 days
-
-**Growth rate:** 0%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 100%
-
-**Fertility sensitivity:** 70%
-
-**Light requirement:** 50%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 5
-
-**Harvest yield:** 15
-
-**Lifespan:** 96 days
-
-**Flammability:** 100%
-
-**Outdoor beauty:** 1
-
-
-## Gleamcap
-
-A massive caveworld mushroom, known for its natural healing properties by caveworld tenders. Gleamcap spores are psycoactive and are released whenever the mushroom is disturbed.
-
-### Basics
-
-**Hit points:** 90 / 90
-
-**Nutrition:** 0.06
-
-**Age:** 0 seconds
-
-**Growing time:** 24 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 50%
-
-**Fertility sensitivity:** 100%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 8
-
-**Harvest yield:** 1
-
-**Lifespan:** 192 days
-
-**Flammability:** 30%
-
-**Cover effectiveness:** 20%
-
-**Beauty:** 4
-
-**Outdoor beauty:** 1
-
-
-## Gleamplum
-
-A strong yellow mushroom tree. Slow-growing, but this woody fungus is very strong and attractive.
-
-### Basics
-
-**Hit points:** 200 / 200
-
-**Nutrition:** 0.30
-
-**Age:** 0 seconds
-
-**Growing time:** 30 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 6
-
-**Harvest yield:** 40
-
-**Lifespan:** 270 days
-
-**Flammability:** 25%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Beauty:** 4
-
-**Outdoor beauty:** 1
-
-
-## Gleamtip
-
-A mushroom species with long narrow glowing caps. They are considered an alternative to flowers by cave dwellers.
-
-### Basics
-
-**Hit points:** 50 / 50
-
-**Nutrition:** 0.12
-
-**Age:** 0 seconds
-
-**Growing time:** 3.5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 0%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 28 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
-
-
-## Glowbulb
-
-A small glowing bulb, found growing in nearly every corner of dark caves. While technically edible, its very rough taste make it better used as a cooked ingredient.
-
-### Basics
-
-**Hit points:** 85 / 85
-
-**Nutrition:** 0.03
-
-**Age:** 0 seconds
-
-**Growing time:** 14 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 50%
-
-**Fertility sensitivity:** 100%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 10
-
-**Lifespan:** 112 days
-
-**Flammability:** 40%
-
-**Cover effectiveness:** 15%
-
-**Beauty:** 2
-
-**Outdoor beauty:** 1
-
-
-## Greatbulb
-
-A larger and hardier version of the glowbulb that grow in smaller cave systems.
-
-### Basics
-
-**Hit points:** 100 / 100
-
-**Nutrition:** 0.72
-
-**Age:** 0 seconds
-
-**Growing time:** 5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 5
-
-**Lifespan:** 40 days
-
-**Flammability:** 35%
-
-**Beauty:** 5
-
-**Outdoor beauty:** 7
-
-
-## Greyfields
-
-A fairly unremarkable mushroom in appearance, taste, and texture; what is notable about them is that it is possible to brew them into mushroom wine.
-
-### Basics
-
-**Hit points:** 65 / 65
-
-**Nutrition:** 0.03
-
-**Age:** 0 seconds
-
-**Growing time:** 14 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 50%
-
-**Fertility sensitivity:** 100%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 8
-
-**Lifespan:** 112 days
-
-**Flammability:** 40%
-
-**Cover effectiveness:** 15%
-
-**Beauty:** 2
-
-**Outdoor beauty:** 1
-
-
-## Healroot grass
-
-Grass that produces healing stalks similar to healroot.
-
-### Basics
-
-**Hit points:** 120 / 120
-
-**Nutrition:** 0.29
-
-**Age:** 0 seconds
-
-**Growing time:** 2 days
-
-**Growth rate:** 0%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 0%
-
-**Light requirement:** 51%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 16 days
-
-**Flammability:** 100%
-
-**Cover effectiveness:** 20%
-
-**Outdoor beauty:** 1
-
-
-## Heatsink fungus
-
-Using a complex mix of chemical reactions, this fungus draws in heat to help fuel its growth. Deep-dwelling troglodytes use its heat-drawing ability to cool off their homes, often by building around it or moving it indoors.
-
-### Basics
-
-**Hit points:** 200 / 200
-
-**Nutrition:** 0.15
-
-**Age:** 0 seconds
-
-**Growing time:** 5 days
-
-**Growth rate:** 39%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 368.2C
-
-**Min growth temperature:** 31.8C
-
-**Minimum growing skill to sow:** 6
-
-**Lifespan:** 45 days
-
-**Flammability:** 0%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Outdoor beauty:** 1
-
-
-## Jade glint fungus
-
-![Jade glint fungus](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Item/Crops/JadeGlints/JadeGlints.png "Jade glint fungus")
-
-A weird yet strangely beautiful fungus capable of surviving most anywhere dark. First engineered as a decorative mushroom it was then later found its real psychite-like proprieties. While it can be eaten raw for a tiny high, its fluids are more often refined and crystalized into a powerful drug known as Glitter, well used in illegal mining companies to keep their assets working on extra shifts.
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
 
 ### Basics
 
 **Hit points:** 60 / 60
 
-**Nutrition:** 0.03
-
-**Age:** 0 seconds
-
-**Growing time:** 8 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 25%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 5
-
-**Lifespan:** 64 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
-
-
-## Jellycap
-
-A strong purple mushroom tree. Slow-growing, but this woody fungus is very strong and attractive.
-
-### Basics
-
-**Hit points:** 200 / 200
-
-**Nutrition:** 0.30
-
-**Age:** 0 seconds
-
-**Growing time:** 18 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 6
-
-**Harvest yield:** 30
-
-**Lifespan:** 162 days
-
-**Flammability:** 25%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Beauty:** 4
-
-**Outdoor beauty:** 1
-
-
-## Kessinger
-
-![Kessinger](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Item/Crops/Kessinger/Kessinger.png "Kessinger")
-
-A very tough frill-like fungus. It is largely inedible to humans, but its tough fruiting body can be eaten by animals.
-
-### Basics
-
-**Hit points:** 85 / 85
-
-**Nutrition:** 0.02
-
-**Age:** 0 seconds
-
-**Growing time:** 3 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 10%
-
-**Fertility sensitivity:** 70%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 6
-
-**Lifespan:** 24 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
-
-
-## Luminous spout
-
-![Luminous spout](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Plant/LuminousSpout/LuminousSpout.png "Luminous spout")
-
-Aquatic fungus that grows in the shape of an upside down cone. It visibly glows in the dark.
-
-### Basics
-
-**Hit points:** 50 / 50
-
-**Nutrition:** 0.17
-
-**Age:** 0 seconds
-
-**Growing time:** 3.5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 0%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 28 days
-
-**Flammability:** 0%
-
-**Outdoor beauty:** 1
-
-
-## Mold fruiting bodies
-
-The fruiting bodies of a mold that grows in caverns.
-
-### Basics
-
-**Hit points:** 50 / 50
-
-**Nutrition:** 0.12
-
-**Age:** 0 seconds
-
-**Growing time:** 4.5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 0%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 36 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
-
-
-## Moonless stripes
-
-Heat-loving and durable, this bizzare fungus thrives in the depths of the earth. While it can be grown elsewhere, it requires high heat to do so properly.
-
-### Basics
-
-**Hit points:** 85 / 85
-
-**Nutrition:** 0.03
-
-**Age:** 0 seconds
-
-**Growing time:** 8 days
-
-**Growth rate:** 13%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 100%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 368.2C
-
-**Min growth temperature:** 44.0C
-
-**Harvest yield:** 16
-
-**Lifespan:** 64 days
-
-**Flammability:** 0%
-
-**Outdoor beauty:** 1
-
-
-## Mortal morel
-
-A slow-growing mushroom which yields fungal medicine when harvested. Sowing and harvesting this fungus is both very labor-intensive tasks because of its delicate structure.
-
-### Basics
-
-**Hit points:** 60 / 60
-
-**Nutrition:** 0.03
-
-**Age:** 0 seconds
-
-**Growing time:** 10 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 100%
-
-**Fertility sensitivity:** 100%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 8
-
-**Harvest yield:** 1
-
-**Lifespan:** 80 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
-
-
-## Mycelium
-
-Extremely wide spread mycelium of many different species that have spread throughout the caverns of the Rim.
-
-### Basics
-
-**Hit points:** 50 / 50
-
-**Nutrition:** 0.12
-
-**Age:** 0 seconds
-
-**Growing time:** 3.5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 0%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 28 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
-
-
-## Mycelium
-
-An extensive mesh of fungal hyphae. Unlike roots which are only one part of a plant, the mycelium is the main body of the fungus, the mushrooms people are familiar with are just the reproductive structures. This network is usually hidden underground but in caves with little soil it has adapted to creep over the surface of the rock.
-
-### Basics
-
-**Hit points:** 150 / 150
-
-**Age:** 0 seconds
-
-**Growing time:** 20 days
-
-**Growth rate:** 0%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 90%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 51%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 5
-
-**Lifespan:** 160 days
-
-**Flammability:** 80%
-
-**Beauty:** 5
-
-
-## Nogtyl
-
-A strong wood-like mushroom. Fast-growing, but doesn't yield much usable material.
-
-### Basics
-
-**Hit points:** 200 / 200
-
-**Nutrition:** 1.15
-
-**Age:** 0 seconds
-
-**Growing time:** 7 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 10%
-
-**Fertility sensitivity:** 70%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 6
-
-**Harvest yield:** 20
-
-**Lifespan:** 63 days
-
-**Flammability:** 0%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Beauty:** 2
-
-**Outdoor beauty:** 1
-
-
-## Nuitae
-
-While its cap's exterior is largely dark in color, its underside glows brightly. It grows most often in water or extremely wet environments.
-
-### Basics
-
-**Hit points:** 90 / 90
-
-**Nutrition:** 0.35
-
-**Age:** 0 seconds
-
-**Growing time:** 3 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 10%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 24 days
-
-**Flammability:** 0%
-
-**Outdoor beauty:** 1
-
-
-## Poptop
-
-![Poptop](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Plant/Poptop/Poptop.png "Poptop")
-
-A spongy mushroom sprout that releases goo-covered spores when exposed to fire. These spores act much like firefoam.
-
-### Basics
-
-**Hit points:** 200 / 200
-
-**Nutrition:** 0.30
-
-**Age:** 0 seconds
-
-**Growing time:** 1 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 6
-
-**Lifespan:** 9 days
-
-**Flammability:** 0%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Outdoor beauty:** 1
-
-
-## Pusmelon
-
-A green, gourd-like fungus that produces sacs of foul-smelling liquid.
-
-### Basics
-
-**Hit points:** 50 / 50
-
-**Nutrition:** 0.12
-
-**Age:** 0 seconds
-
-**Growing time:** 3.8 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 50%
-
-**Fertility sensitivity:** 70%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 30.4 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
-
-
-## Ravelmush
-
-The Ravelmush is a strange mushroom that spreads its mycelium wide, digesting filth to fuel its own growth.
-
-### Basics
-
-**Hit points:** 200 / 200
-
-**Nutrition:** 0.19
-
-**Age:** 0 seconds
-
-**Growing time:** 5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 6
-
-**Harvest yield:** 25
-
-**Lifespan:** 45 days
-
-**Flammability:** 35%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Outdoor beauty:** 1
-
-
-## Royal bracket
-
-A braket fungus related to the oyster mushroom of old Terra that glows with a luxurious golden glow.
-
-### Basics
-
-**Hit points:** 65 / 65
+**Market value:** $2.00
 
 **Nutrition:** 0.05
 
-**Age:** 0 seconds
+**Flammability:** 50%
 
-**Growing time:** 30 days
+**Mass:** 0.03 kg
 
-**Growth rate:** 100%
+**Source species:** Sonar rabbit
 
-**Attributes:** Harvestable, limited lifespan
+**Food poison chance:** 2%
 
-**Fertility requirement:** 50%
+**Beauty:** -4
 
-**Fertility sensitivity:** 100%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 23
-
-**Lifespan:** 240 days
-
-**Flammability:** 40%
-
-**Cover effectiveness:** 15%
-
-**Beauty:** 10
-
-**Outdoor beauty:** 1
+**Deterioration rate:** 6.00 / day
 
 
-## Rustpuff
+## Stalagmite
 
-A large puffball mushroom with flaky, rust-colored spores.
+A stalagmite is a type of rock formation that rises from the floor of a cave due to the accumulation of material deposited on the floor from ceiling.
 
 ### Basics
 
 **Hit points:** 50 / 50
 
-**Nutrition:** 0.12
+**Flammability:** 0%
 
-**Age:** 0 seconds
+**Cover effectiveness:** 35%
 
-**Growing time:** 5.5 days
+**Beauty:** 9
 
-**Growth rate:** 100%
+**Outdoor beauty:** 5
 
-**Attributes:** Limited lifespan
+### Building
 
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 30%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 44 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
+**Paintable:** No
 
 
-## Sagecrust
+## Stalagmite
 
-A tough, leafy lichen that can survive with minimal light.
+A stalagmite is a type of rock formation that rises from the floor of a cave due to the accumulation of material deposited on the floor from ceiling.
 
 ### Basics
 
-**Hit points:** 85 / 85
+**Hit points:** 50 / 50
 
-**Nutrition:** 0.12
+**Flammability:** 0%
 
-**Age:** 0 seconds
+**Cover effectiveness:** 35%
 
-**Growing time:** 3.5 days
+**Beauty:** 9
 
-**Growth rate:** 100%
+**Outdoor beauty:** 5
 
-**Attributes:** Limited lifespan
+### Building
 
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 0%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 28 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
+**Paintable:** No
 
 
-## Shimbershroom
+## Stalagmite
 
-A lanky mushroom tree that produces bioluminescence from its cap.
+A stalagmite is a type of rock formation that rises from the floor of a cave due to the accumulation of material deposited on the floor from ceiling.
 
 ### Basics
 
-**Hit points:** 200 / 200
+**Hit points:** 50 / 50
 
-**Nutrition:** 0.30
+**Flammability:** 0%
 
-**Age:** 0 seconds
+**Cover effectiveness:** 35%
 
-**Growing time:** 10 days
+**Beauty:** 9
 
-**Growth rate:** 100%
+**Outdoor beauty:** 5
 
-**Attributes:** Harvestable, limited lifespan
+### Building
 
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 6
-
-**Harvest yield:** 30
-
-**Lifespan:** 90 days
-
-**Flammability:** 25%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Beauty:** 4
-
-**Outdoor beauty:** 1
-
-
-## Shimmershroom
-
-Some soft and delicate caveworld shimmershrooms. Much appreciated for their subtle taste they are considered a delicacy by caveworlds inhabitants.
-
-### Basics
-
-**Hit points:** 25 / 25
-
-**Nutrition:** 0.02
-
-**Age:** 0 seconds
-
-**Growing time:** 10 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 50%
-
-**Fertility sensitivity:** 100%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 7
-
-**Harvest yield:** 5
-
-**Lifespan:** 80 days
-
-**Flammability:** 40%
-
-**Cover effectiveness:** 10%
-
-**Beauty:** 5
-
-**Outdoor beauty:** 1
-
-
-## Shine cap
-
-This large mushroom lives in symbiosis with a surprisingly tasty slime mold called Glimmerslime.
-
-### Basics
-
-**Hit points:** 85 / 85
-
-**Nutrition:** 0.19
-
-**Age:** 0 seconds
-
-**Growing time:** 30 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 70%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 6
-
-**Harvest yield:** 20
-
-**Lifespan:** 270 days
-
-**Flammability:** 35%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Beauty:** 2
-
-**Outdoor beauty:** 2
-
-
-## Skulltop
-
-An extremely deadly mushroom that steadily releases toxic spores into the air. These spores rapidly produce toxic buildup in creatures not immune to poisons.
-
-### Basics
-
-**Hit points:** 200 / 200
-
-**Nutrition:** 0.02
-
-**Growing time:** 1 days
-
-**Growth rate:** 100%
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 0%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 6
-
-**Flammability:** 35%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Outdoor beauty:** 1
+**Paintable:** No
 
 
 ## Starchstalk
 
 ![Starchstalk](https://raw.githubusercontent.com/biomes-team/BiomesCaverns/master/Textures/BMT_Caverns/Things/Item/Crops/Starchstalk/Starchstalk.png "Starchstalk")
 
-Essentially a potato-like root that has grown upwards, it is farmed by cave-dwelling tribes due to the ease in which it grows even on the worst soil.
-
-### Basics
-
-**Hit points:** 85 / 85
-
-**Nutrition:** 0.04
-
-**Age:** 0 seconds
-
-**Growing time:** 6 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 50%
-
-**Fertility sensitivity:** 30%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 11
-
-**Lifespan:** 48 days
-
-**Flammability:** 100%
-
-**Outdoor beauty:** 1
-
-
-## Stimquill
-
-Known for its stimulant properties, this plant is found wild deep underground. It does not grow well in captivity but flourishes in the wild.
+Essentially a potato-like root that has grown upwards.
 
 ### Basics
 
 **Hit points:** 60 / 60
 
-**Nutrition:** 0.12
+**Market value:** $1.10
 
-**Age:** 0 seconds
+**Nutrition:** 0.05
 
-**Growing time:** 5.5 days
+**Flammability:** 100%
 
-**Growth rate:** 100%
+**Mass:** 0.02 kg
 
-**Attributes:** Harvestable, limited lifespan
+**Food poison chance:** 2%
 
-**Fertility requirement:** 5%
+**Beauty:** -4
 
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 4
-
-**Lifespan:** 44 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
+**Deterioration rate:** 6.00 / day
 
 
-## Stink lattice
+## Stimquill
 
-The gasses from this latice-like fungus smell like a rotting corpse.
+A drug that is both stimulating and calming.
 
 ### Basics
 
-**Hit points:** 200 / 200
+**Hit points:** 50 / 50
 
-**Nutrition:** 0.02
+**Market value:** $15
 
-**Age:** 0 seconds
+**Nutrition:** 0.20
 
-**Growing time:** 4 days
+**Flammability:** 100%
 
-**Growth rate:** 39%
+**Mass:** 0.10 kg
 
-**Attributes:** Limited lifespan
+**Beauty:** -4
 
-**Fertility requirement:** 5%
+**Deterioration rate:** 4.00 / day
 
-**Fertility sensitivity:** 30%
+### Drug
 
-**Light requirement:** 0%
+**Recreation:** 50% (chemical consumption)
 
-**Max growth temperature:** 368.2C
+**Drug category:** Social
 
-**Min growth temperature:** 31.8C
+**High gain per dose:** 50%
 
-**Minimum growing skill to sow:** 6
+**High fall rate:** 75% / day
 
-**Lifespan:** 36 days
+**High duration per dose:** 0.7 days
 
-**Flammability:** 0%
+**Safe dose interval for adults:** Always safe
 
-**Cover effectiveness:** 25%
+**Random overdose chance:** 0%
 
-**Mass:** 150.00 kg
+### Effects
 
-**Outdoor beauty:** 1
+**Global work speed:** +10%
+
+**Moving:** +10%
 
 
-## Violet wimple
+## Thrumbungus meat
 
-A big violet capped mushroom. While not very productive, it does produce edible fungus.
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Thrumbungus
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Tough chitin
+
+Chitin of a giant insect. It's quite durable.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $5.00
+
+**Flammability:** 100%
+
+**Mass:** 0.03 kg
+
+**Source species:** Foundry beetle, megapleura, shatterjaw beetle
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+### Multipliers when made of this
+
+**Max hit points:** 120%
+
+**Armor - Sharp:** 110%
+
+**Armor - Blunt:** 60%
+
+**Armor - Heat:** 150%
+
+**Insulation - Cold:** 15.0C
+
+**Insulation - Heat:** 15.0C
+
+**Flammability offset:** -20%
+
+**Beauty:** 300%
+
+
+## Truffle mole meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Truffle mole
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Wooly spider egg (fert.)
+
+A wooly spider egg. If all goes well, it should hatch into a baby spider. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $10
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Wooly spider meat
+
+Raw butchered flesh. If necessary, can be cooked into meals, or even eaten raw. Extremely unappetizing.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $0.50
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Wooly spider
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Xyrion egg (fert.)
+
+A fertilized xyrion egg. If all goes well, it should hatch into a xyrion. It can be eaten raw, but it's much better cooked.
+
+### Basics
+
+**Hit points:** 20 / 20
+
+**Market value:** $20
+
+**Nutrition:** 0.25
+
+**Flammability:** 70%
+
+**Mass:** 0.15 kg
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 2.00 / day
+
+
+## Xyrion meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Xyrion
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
+
+
+## Xyrion tail
+
+A xyrions tail. It is still twitching a bit.
 
 ### Basics
 
 **Hit points:** 100 / 100
 
-**Nutrition:** 0.72
+**Market value:** $2.00
 
-**Age:** 0 seconds
-
-**Growing time:** 5 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Harvest yield:** 4
-
-**Lifespan:** 40 days
-
-**Flammability:** 35%
-
-**Outdoor beauty:** 1
-
-
-## Viritoll
-
-A strong green mushroom tree. Fast-growing, but doesn't yield much usable material.
-
-### Basics
-
-**Hit points:** 200 / 200
-
-**Nutrition:** 0.30
-
-**Age:** 0 seconds
-
-**Growing time:** 7 days
-
-**Growth rate:** 100%
-
-**Attributes:** Harvestable, limited lifespan
-
-**Fertility requirement:** 70%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Minimum growing skill to sow:** 6
-
-**Harvest yield:** 16
-
-**Lifespan:** 63 days
-
-**Flammability:** 25%
-
-**Cover effectiveness:** 25%
-
-**Mass:** 150.00 kg
-
-**Beauty:** 2
-
-**Outdoor beauty:** 1
-
-
-## Wrinklecap
-
-A subterranean fungus that grows in damp environments. It is often eaten by fungivores.
-
-### Basics
-
-**Hit points:** 90 / 90
-
-**Nutrition:** 0.69
-
-**Age:** 0 seconds
-
-**Growing time:** 3 days
-
-**Growth rate:** 100%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 10%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 0%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 24 days
-
-**Flammability:** 0%
-
-**Outdoor beauty:** 1
-
-
-## Yum bulbs
-
-With brightly glowing tips, this fungus attracts animals to eat it and unwittingly spread its durable spores after they pass through the digestive tract.
-
-### Basics
-
-**Hit points:** 45 / 45
-
-**Nutrition:** 0.15
-
-**Age:** 0 seconds
-
-**Growing time:** 5 days
-
-**Growth rate:** 0%
-
-**Attributes:** Limited lifespan
-
-**Fertility requirement:** 5%
-
-**Fertility sensitivity:** 50%
-
-**Light requirement:** 50%
-
-**Max growth temperature:** 58.0C
-
-**Min growth temperature:** 0.0C
-
-**Lifespan:** 40 days
+**Nutrition:** 0.05
 
 **Flammability:** 100%
 
-**Beauty:** 12
+**Mass:** 0.003 kg
 
-**Outdoor beauty:** 14
+**Source species:** 
+
+**Beauty:** -4
+
+**Deterioration rate:** 5.00 / day
+
+
+## Yooka meat
+
+Raw butchered flesh. Can be cooked into meals, or eaten raw.
+
+### Basics
+
+**Hit points:** 60 / 60
+
+**Market value:** $2.00
+
+**Nutrition:** 0.05
+
+**Flammability:** 50%
+
+**Mass:** 0.03 kg
+
+**Source species:** Yooka
+
+**Food poison chance:** 2%
+
+**Beauty:** -4
+
+**Deterioration rate:** 6.00 / day
 
